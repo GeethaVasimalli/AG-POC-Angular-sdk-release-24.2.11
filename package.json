@@ -69,7 +69,7 @@
     "@danielmoncada/angular-datetime-picker": "^18.1.0",
     "@pega/angular-sdk-components": "~24.2.12",
     "@pega/auth": "~0.2.29",
-    "@pega/cosmos-react-condition-builder": "^7.0.4",
+    "@pega/cosmos-react-condition-builder": "^8.13.1",
     "@pega/cosmos-react-core": "^7.0.4",
     "@pega/cosmos-react-work": "^7.0.4",
     "@tinymce/tinymce-angular": "^8.0.1",

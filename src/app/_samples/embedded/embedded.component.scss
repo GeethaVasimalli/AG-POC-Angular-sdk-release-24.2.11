@@ -1,0 +1,29 @@
+.progress-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  background-color: var(--app-background-color);
+  position: fixed;
+  z-index: 99999;
+  top: 0px;
+  left: 0px;
+  opacity: 0.5;
+}
+
+.progress-spinner {
+  text-align: center;
+}
+.embedded-container{
+  background-image: url('/assets/BackgroundImage.jpg');
+  background-size: cover;
+  background-color: dimgrey;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+  z-index: 0;
+}

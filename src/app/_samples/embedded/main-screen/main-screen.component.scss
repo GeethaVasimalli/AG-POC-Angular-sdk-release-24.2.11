@@ -1,0 +1,61 @@
+.embed-main-screen {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.embed-banner {
+  text-align: center;
+  width: 100%;
+  padding: 20px;
+}
+
+.embed-shopping-options {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.pega-part-info {
+  display: flex;
+  flex-direction: row;
+}
+
+.pega-part-pega {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  padding: 0 1rem;
+}
+
+.pega-part-text {
+  padding-left: 50px;
+}
+
+.pega-part-accompaniment {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.pega-part-accompaniment-text {
+  font-size: 20px;
+  line-height: 40px;
+  padding: 20px 20px;
+  color: var(--app-form-color);
+  font-weight: normal;
+  text-align: justify;
+}
+
+.pega-part-accompaniment-image {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.case-id-text {
+  margin-left: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--app-primary-color);
+}

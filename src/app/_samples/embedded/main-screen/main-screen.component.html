@@ -1,0 +1,31 @@
+<div class="embed-main-screen">
+  <div *ngIf="showTriplePlayOptions$">
+    <div class="embed-banner">
+      <h5>Combine TV, Internet, and Voice for the best deal</h5>
+    </div>
+    <div class="embed-shopping-options">
+      <ng-container *ngFor="let option of shoppingOptionsList">
+        <app-shopping-card [option]="option" (onShopNowButtonClick)="onShopNow($event)"></app-shopping-card>
+      </ng-container>
+    </div>
+  </div>
+  <div *ngIf="showResolution$">
+    <app-resolution-screen [caseID]="caseID"></app-resolution-screen>
+  </div>
+  <div *ngIf="showPega$" class="pega-part-info">
+    <div class="pega-part-accompaniment">
+      <div class="pega-part-accompaniment-text">
+        <div>
+          <b style="text-transform: uppercase; font-size: 30px">Pega Constellation SDK</b>
+        </div>
+        An advanced front-end framework that enables seamless embedding of Pega case management and workflow experiences directly into your Angular applications.
+        <span *ngIf="caseID" class="case-id-text">Case ID: {{ caseID }}</span>
+      </div>
+    </div>
+    <div class="pega-part-pega" id="pega-part-of-page">
+      <component-mapper name="RootContainer" [props]="{ pConn$, displayOnlyFA$: true }"></component-mapper>
+      <br />
+      <div class="pega-part-text"></div>
+    </div>
+  </div>
+</div>

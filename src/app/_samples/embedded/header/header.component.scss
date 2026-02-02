@@ -1,0 +1,15 @@
+.embedded-header {
+  display: flex;
+  align-items: center;
+  height: 64px;
+  padding: 0px 20px;
+  background-color: transparent;
+  // Using Angular Material theme color
+  color: var(--app-form-color);
+}
+
+.embed-top-icon {
+  width: 60px;
+  // Use theme filter if you need to invert colors to match theme
+  // filter: var(--app-white-color-filter);
+}
